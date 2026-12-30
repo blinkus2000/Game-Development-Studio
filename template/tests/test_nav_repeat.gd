@@ -108,3 +108,40 @@ func test_other_actions_are_ignored() -> void:
 	e.pressed = true
 	assert_false(repeat.handle(e))
 	assert_eq(steps.size(), 0)
+
+
+## A stick event matches both directions of its axis, so these send real ones.
+func _stick(axis: JoyAxis, value: float) -> bool:
+	var event: InputEventJoypadMotion = InputEventJoypadMotion.new()
+	event.axis = axis
+	event.axis_value = value
+	return repeat.handle(event)
+
+
+func _watch_actions() -> Array[StringName]:
+	var seen: Array[StringName] = []
+	repeat.step.connect(func(action: StringName, _amount: int) -> void: seen.append(action))
+	return seen
+
+
+func test_stick_steps_in_all_four_directions() -> void:
+	var seen: Array[StringName] = _watch_actions()
+	for axis: JoyAxis in [JOY_AXIS_LEFT_X, JOY_AXIS_LEFT_Y]:
+		for value: float in [-1.0, 1.0]:
+			assert_true(_stick(axis, value), "taken")
+			_stick(axis, 0.0)
+			assert_false(repeat.is_holding(), "back in the middle stops it")
+	assert_eq(seen, [&"ui_left", &"ui_right", &"ui_up", &"ui_down"] as Array[StringName])
+
+
+func test_stick_flicked_across_changes_direction() -> void:
+	var seen: Array[StringName] = _watch_actions()
+	for value: float in [-1.0, 1.0, -1.0]:
+		assert_true(_stick(JOY_AXIS_LEFT_X, value))
+	assert_eq(seen, [&"ui_left", &"ui_right", &"ui_left"] as Array[StringName])
+
+
+func test_stick_wobble_while_held_does_not_step_again() -> void:
+	_stick(JOY_AXIS_LEFT_X, 1.0)
+	assert_true(_stick(JOY_AXIS_LEFT_X, 0.9), "still taken, so focus does not move either")
+	assert_eq(steps.size(), 1)

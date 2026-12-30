@@ -43,9 +43,9 @@ func handle(event: InputEvent) -> bool:
 			if _held != action:
 				_start(action)
 			return true
+		# A stick event is also the release of its axis's other direction: keep looking.
 		if event.is_action_released(action) and _held == action:
 			stop()
-		return false
 	return false
 
 
