@@ -1,0 +1,20 @@
+{
+  "disableClaudeAiConnectors": true,
+  "permissions": {
+    "allow": [
+      "PowerShell(node template/tools/check.mjs)",
+      "PowerShell(node games/*/tools/check.mjs)",
+      "Bash(node template/tools/check.mjs)",
+      "Bash(node games/*/tools/check.mjs)"
+    ],
+    "ask": ["mcp__godot-mcp__godot_exec"]
+  },
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [{ "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/focus.mjs\" hook" }] }
+    ],
+    "SubagentStart": [
+      { "hooks": [{ "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/focus.mjs\" hook" }] }
+    ]
+  }
+}

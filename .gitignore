@@ -1,0 +1,21 @@
+# Games: each is its own git repo
+/games/*
+!/games/.gitkeep
+# Shared asset library: bought packs usually may not be shared
+/assets/*
+!/assets/.gitkeep
+!/assets/studio/
+/assets/studio/*
+!/assets/studio/.gitkeep
+# Tools, such as the studio's own copy of Godot
+/.tools/*
+!/.tools/.gitkeep
+# What each agent has learned on this PC
+/.claude/agent-memory/*/*
+!/.claude/agent-memory/*/.gitkeep
+/.claude/settings.local.json
+/.claude/focus.local
+.idea/
+**/.godot/
+**/build/
+**/shots/
