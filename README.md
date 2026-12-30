@@ -26,6 +26,10 @@ A reusable workspace for making 2D pixel art games in Godot 4.7.2 with Claude Co
 
 The template's test screen is still a stub, and it has no export presets yet.
 
+## Licence
+
+MIT, see `LICENSE`. Games you make with it are yours. The files below keep their own licences.
+
 ## Third-party files
 
 The template includes [GUT](https://github.com/bitwes/Gut) (MIT), the [Godot MCP](https://github.com/satelliteoflove/godot-mcp) addon (MIT) and the Departure Mono font (licence in `template/fonts/`).
