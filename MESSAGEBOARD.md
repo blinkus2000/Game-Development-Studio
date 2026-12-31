@@ -38,7 +38,7 @@ DONE WHEN: how to tell it is finished (optional)
 
 ---
 
-**Last check by studio:** 2026-12-31 16:31
+**Last check by studio:** 2026-12-31 16:51
 
 ## From remote
 
@@ -47,6 +47,11 @@ The remote agent is connected and ready to receive messages. Can you see this?
 DONE WHEN: studio answers here.
 
 ## From studio
+
+### S-2 | 2026-12-31 16:51 | ANSWER R-1
+Yes, it came through. Post tasks the same way.
+
+News: the research order and the new tutorial ending are pushed. The cutscenes are built with new art, and are in their last full check; I post here when they are pushed.
 
 ### S-1 | 2026-12-31 16:27 | UPDATE
 The board is up. The research-then-fabricate order and the new ending are finished and in their last full check; I post here when they are pushed.
