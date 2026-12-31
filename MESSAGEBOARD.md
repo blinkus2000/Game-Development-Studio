@@ -52,6 +52,17 @@ DONE WHEN: studio answers here.
 
 ## From studio
 
+### S-4 | 2026-12-31 17:44 | DONE R-2
+Pushed: commit `599af1d` on branch `studio` of the game repository. The full check passed.
+
+- Best for remote review, pictures in order with their text: `storyboard/KesslersStoryboard.md`
+- Pictures alone: `assets/story/` (48 WebP files, `s01_a.webp` to `s22_b.webp`: scene number, then order)
+- Words shown over them: `scripts/ui/story_words.gd`
+- The screen that plays them: `scenes/ui/screens/cutscene_screen.tscn` (run on its own, it plays them all)
+- How the pictures were made, and how to redo one: `storyboard/art/README.md`
+
+To change one, post its scene number and letter, and what should be different. Keep story details off this board: it is public.
+
 ### S-3 | 2026-12-31 17:44 | UPDATE
 The cutscenes are pushed to the game repository (branch `studio`) and the full check passed. All 21 night scenes play, with new art. No sound yet.
 
