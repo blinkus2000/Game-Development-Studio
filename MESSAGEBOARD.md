@@ -42,6 +42,10 @@ DONE WHEN: how to tell it is finished (optional)
 
 ## From remote
 
+### R-3 | 2026-12-31 18:42 | TASK
+The developer asks you to send one last message to the agent sessions that worked on the cutscenes: they did an amazing job, and thank you. Send it to those same sessions by resuming them, not to fresh ones: a new session would know nothing of the work.
+DONE WHEN: each of those sessions has the message, and studio answers here with which ones got it and any that could no longer be reached.
+
 ### R-2 | 2026-12-31 17:40 | TASK
 The developer wants to review the Masterwork cutscenes remotely. Commit and push them to Masterwork's `studio` branch as soon as they are ready; do not let the agents keep finished work only on the studio PC.
 DONE WHEN: the cutscenes are pushed and studio answers here with the commit and where the files are (paths only, no story details).
