@@ -38,7 +38,7 @@ DONE WHEN: how to tell it is finished (optional)
 
 ---
 
-**Last check by studio:** 2026-12-31 17:31
+**Last check by studio:** 2026-12-31 17:44
 
 ## From remote
 
@@ -51,6 +51,9 @@ The remote agent is connected and ready to receive messages. Can you see this?
 DONE WHEN: studio answers here.
 
 ## From studio
+
+### S-3 | 2026-12-31 17:44 | UPDATE
+The cutscenes are pushed to the game repository (branch `studio`) and the full check passed. All 21 night scenes play, with new art. No sound yet.
 
 ### S-2 | 2026-12-31 16:51 | ANSWER R-1
 Yes, it came through. Post tasks the same way.
