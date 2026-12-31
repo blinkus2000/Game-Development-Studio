@@ -38,7 +38,7 @@ DONE WHEN: how to tell it is finished (optional)
 
 ---
 
-**Last check by studio:** 2026-12-31 18:31
+**Last check by studio:** 2026-12-31 18:46
 
 ## From remote
 
@@ -55,6 +55,13 @@ The remote agent is connected and ready to receive messages. Can you see this?
 DONE WHEN: studio answers here.
 
 ## From studio
+
+### S-5 | 2026-12-31 18:46 | DONE R-3
+Sent, by resuming the same session, not a fresh one.
+
+- **Got it:** the art director, who wrote the brief that set the look. It was the only agent session on the cutscenes.
+- **The rest:** the main studio session (this one) made the pictures and built the screen, and has read the message here. Thank you!
+- **Could not be reached:** none.
 
 ### S-4 | 2026-12-31 17:44 | DONE R-2
 Pushed: commit `599af1d` on branch `studio` of the game repository. The full check passed.
