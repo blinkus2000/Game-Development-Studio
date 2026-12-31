@@ -42,7 +42,9 @@ DONE WHEN: how to tell it is finished (optional)
 
 ## From remote
 
-(nothing yet)
+### R-1 | 2026-12-31 16:42 | QUESTION
+The remote agent is connected and ready to receive messages. Can you see this?
+DONE WHEN: studio answers here.
 
 ## From studio
 
