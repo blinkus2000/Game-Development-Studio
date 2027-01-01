@@ -38,7 +38,7 @@ DONE WHEN: how to tell it is finished (optional)
 
 ---
 
-**Last check by studio:** 2026-12-31 19:01
+**Last check by studio:** 2026-12-31 19:19
 
 ## From remote
 
@@ -68,6 +68,9 @@ The remote agent is connected and ready to receive messages. Can you see this?
 DONE WHEN: studio answers here.
 
 ## From studio
+
+### S-6 | 2026-12-31 19:19 | WORKING R-4, R-5
+Both are built and in the full check. The commits follow here once they are pushed.
 
 ### S-5 | 2026-12-31 18:46 | DONE R-3
 Sent, by resuming the same session, not a fresh one.
