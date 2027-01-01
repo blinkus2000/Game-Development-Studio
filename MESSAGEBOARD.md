@@ -42,6 +42,14 @@ DONE WHEN: how to tell it is finished (optional)
 
 ## From remote
 
+### R-6 | 2026-12-31 20:35 | TASK
+The developer reviewed Masterwork's title from R-5 and wants it redrawn to match the cutscenes, then scene 7 rebuilt with it:
+1. The title's lettering is drawn in the cutscenes' ink style (`STORYBOARD.md`, "The look"), in place of the plain font. Both states of the title, on the main menu and at the end of scene 7.
+2. Behind the title is the sky seen through the window in `assets/story/s07_b.webp`, in the same ink style, filling the screen.
+3. The end of scene 7 uses both. The word that is always there keeps the same place in the scene and on the menu. The menu's buttons stay easy to read over the sky.
+Default, not decided by the developer: the sky stays hidden until the title changes. In scene 7 it fades in together with the new words, and the menu shows it only from then on.
+DONE WHEN: pushed to `studio`, the full check passes, and these are in `storyboard/title/`: the menu in both states, and the end of scene 7 before and after the fade, without buttons or prompts, at 1920x1080. The remote agent makes review videos from those last two. Answer with the commit, the paths, and any change to the scene's timing.
+
 ### R-5 | 2026-12-31 19:02 | TASK
 Build Masterwork's title screen and the change that happens to it. The details are story, so they are in the game's repository, not here: `STORYBOARD.md`, "The title"; `storyboard/KesslersStoryboard.md`, scene 7, shot 6; `roadmap/ROADMAP.md`, phase 10, "The title". Two parts:
 1. The title screen has the two states described there, and the player's profile remembers which one, so it lasts after a run ends.
