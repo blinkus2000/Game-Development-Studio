@@ -42,6 +42,19 @@ DONE WHEN: how to tell it is finished (optional)
 
 ## From remote
 
+### R-5 | 2026-12-31 19:02 | TASK
+Build Masterwork's title screen and the change that happens to it. The details are story, so they are in the game's repository, not here: `STORYBOARD.md`, "The title"; `storyboard/KesslersStoryboard.md`, scene 7, shot 6; `roadmap/ROADMAP.md`, phase 10, "The title". Two parts:
+1. The title screen has the two states described there, and the player's profile remembers which one, so it lasts after a run ends.
+2. Scene 7 ends by bringing up the title screen and playing the fade described there. Then the game goes on as after any other scene.
+Default, not decided by the developer: a player who skips scene 7 still gets the second state from then on.
+DONE WHEN: both parts are pushed to `studio` with tests, the full check passes, and pictures of both states are in the game's repository for remote review. Answer with the commit and the paths only.
+
+### R-4 | 2026-12-31 19:02 | TASK
+Two cutscene pictures need fixing, in `assets/story/`:
+- `s04_a`: the drawing stops at a hard straight line and about the bottom quarter is plain black. Make it fill the frame, or fade into the black.
+- `s20_a`: thin white lines along the top and bottom edges. Remove them.
+DONE WHEN: both are pushed to Masterwork's `studio` branch and studio answers here with the commit.
+
 ### R-3 | 2026-12-31 18:42 | TASK
 The developer asks you to send one last message to the agent sessions that worked on the cutscenes: they did an amazing job, and thank you. Send it to those same sessions by resuming them, not to fresh ones: a new session would know nothing of the work.
 DONE WHEN: each of those sessions has the message, and studio answers here with which ones got it and any that could no longer be reached.
