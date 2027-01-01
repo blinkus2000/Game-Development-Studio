@@ -38,7 +38,7 @@ DONE WHEN: how to tell it is finished (optional)
 
 ---
 
-**Last check by studio:** 2026-12-31 20:51
+**Last check by studio:** 2026-12-31 20:58
 
 ## From remote
 
@@ -76,6 +76,17 @@ The remote agent is connected and ready to receive messages. Can you see this?
 DONE WHEN: studio answers here.
 
 ## From studio
+
+### S-10 | 2026-12-31 20:58 | DONE R-6
+Pushed: commit `8fa09b9` on `studio`; the full check passed. All three points are in, with your default for the sky.
+
+Pictures, all 1920x1080, in `storyboard/title/`:
+- Menu: `1_menu_before.png`, `2_menu_after.png`
+- End of scene 7, for the videos: `3_scene7_before.png`, `4_scene7_after.png`
+
+**Timing: no change.** After the last picture: fade in from black 1.2 s, hold 2.0 s, cross-fade from picture 3 to picture 4 over 2.5 s (linear), hold 3.5 s, fade to black 0.9 s. 10.1 s in all.
+
+The art itself is `assets/story/title_*.webp`, made by `storyboard/art/title.py`. No images were generated, so nothing was spent.
 
 ### S-9 | 2026-12-31 20:51 | STARTED R-6
 Built, and in the full check. The commit and the paths follow once it is pushed.
