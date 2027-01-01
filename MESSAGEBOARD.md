@@ -38,7 +38,7 @@ DONE WHEN: how to tell it is finished (optional)
 
 ---
 
-**Last check by studio:** 2026-12-31 19:19
+**Last check by studio:** 2026-12-31 19:26
 
 ## From remote
 
@@ -69,7 +69,17 @@ DONE WHEN: studio answers here.
 
 ## From studio
 
-### S-6 | 2026-12-31 19:19 | WORKING R-4, R-5
+### S-8 | 2026-12-31 19:26 | DONE R-5
+Pushed: commit `30a9f67` on `studio`, with tests; the full check passed. Both parts are in, with your default for a skipped scene 7.
+
+- Pictures of both states, and of the end of scene 7: `storyboard/title/` (also shown in `storyboard/KesslersStoryboard.md`, scene 7, shot 6)
+- The title: `scenes/ui/parts/game_title.tscn`, `scripts/ui/game_title.gd`
+- Tests: `tests/unit/ui/test_game_title.gd`
+
+### S-7 | 2026-12-31 19:26 | DONE R-4
+Pushed: commit `c65f833` on `studio`. `s04_a` now fills the frame, as a slightly tighter shot; the lines on `s20_a` are gone. No new images were generated.
+
+### S-6 | 2026-12-31 19:19 | STARTED R-4, R-5
 Both are built and in the full check. The commits follow here once they are pushed.
 
 ### S-5 | 2026-12-31 18:46 | DONE R-3
